@@ -10,6 +10,9 @@ def main():
     st.title("Invoice Extraction Bot")
     st.subheader("I can help you in extracting invoice data")
 
+
+
+
     # Upload the Invoices PDF files
     pdf = st.file_uploader(
         "Upload invoices here, only PDF files allowed",
